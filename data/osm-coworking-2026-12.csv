@@ -1,0 +1,11 @@
+city,country,count,population,pop_source,per_100k,query_date,method
+Porto,PT,36,273476,INE Portugal estimate 2025-12-31 https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012918&lang=PT&Dim1=S7A2025&Dim2=11A1312&Dim3=T&Dim4=T (via wikidata.org/wiki/Q36433),13.16,2026-12-11,"area of OSM relation 3372453 (admin_level=7, wikidata=Q36433)"
+Athens,GR,,643452,ELSTAT 2021 census https://www.statistics.gr/el/2021-census-res-pop-results (via wikidata.org/wiki/Q1524),,2026-12-12,not retrieved: Overpass unavailable or no boundary relation
+New York City,US,17,8804190,"US Census 2020 https://data.census.gov/cedsci/table?t=Populations%20and%20People&g=0100000US,%241600000&y=2020 (via wikidata.org/wiki/Q60)",0.19,2026-12-12,"area of OSM relation 175905 (admin_level=5, wikidata=Q60)"
+Chicago,US,2,2746388,"US Census 2020 https://data.census.gov/cedsci/table?t=Populations%20and%20People&g=0100000US,%241600000&y=2020 (via wikidata.org/wiki/Q1297)",0.07,2026-12-12,"area of OSM relation 122604 (admin_level=8, wikidata=Q1297)"
+Lisbon,PT,3,545796,INE Portugal census 2021 http://mapas.ine.pt/download/index2021.phtml (via wikidata.org/wiki/Q597),0.55,2026-12-12,"area of OSM relation 5400890 (admin_level=7, wikidata=Q597)"
+Tucson,US,0,542629,US Census 2020 https://data.census.gov/cedsci/table?q=United%20States&tid=DECENNIALPL2020.P1 (via wikidata.org/wiki/Q18575),0.0,2026-12-12,"area of OSM relation 253824 (admin_level=8, wikidata=Q18575)"
+Buenos Aires,AR,8,3121707,INDEC census 2022 https://censo.gob.ar/wp-content/uploads/2023/11/CNPHV2022_RD_Indicadores-demogrA%C2%A1ficos.pdf (via wikidata.org/wiki/Q1486),0.26,2026-12-12,"area of OSM relation 1224652 (admin_level=8, wikidata=Q1486)"
+Mexico City,MX,2,9209944,INEGI census 2020 https://www.inegi.org.mx/programas/ccpv/2020/ (via wikidata.org/wiki/Q1489),0.02,2026-12-12,"area of OSM relation 1376330 (admin_level=4, wikidata=Q1489)"
+Barcelona,ES,11,1717247,Idescat 2025-01-01 https://www.idescat.cat/emex/?id=080193 (via wikidata.org/wiki/Q1492),0.64,2026-12-12,"area of OSM relation 347950 (admin_level=8, wikidata=Q1492)"
+Chiang Mai,TH,9,,no official figure matching the OSM boundary fetched,,2026-12-12,"area of OSM relation 18271830 (admin_level=7, wikidata=Q52028)"
